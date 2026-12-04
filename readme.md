@@ -43,9 +43,7 @@ Language documentation is provided by Scott Pakin [here](https://github.com/lanl
 
 ## New in Latest Subversion
 
-- Updated the qmasm-ts license following clarifications.
-
-- Thanks to Dr. Pakin for helping me to understand [qmasm](https://github.com/lanl/qmasm/wiki)'s license!
+- Added Jasmine test coverage.
 
 ## Usage
 
@@ -147,6 +145,8 @@ npm test
 The original QMASM author:
 
 - Scott Pakin. "A Quantum Macro Assembler". In Proceedings of the 20th Annual IEEE High Performance Extreme Computing Conference (HPEC 2016), Waltham, Massachusetts, USA, 13–15 September 2016. [DOI: 10.1109/HPEC.2016.7761637](http://dx.doi.org/10.1109/HPEC.2016.7761637).
+
+Thanks to Dr. Pakin for helping me to understand [qmasm](https://github.com/lanl/qmasm/wiki)'s license!
 
 ## License
 
